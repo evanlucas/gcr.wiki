@@ -1,4 +1,4 @@
-# run in prduction envirument
+# run in production environment
 
 ## pm2 (recommended)
 
